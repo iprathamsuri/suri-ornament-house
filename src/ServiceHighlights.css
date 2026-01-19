@@ -1,0 +1,65 @@
+.service-bar {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  background: #fbf6ef;
+  padding: 40px 60px;
+  gap: 30px;
+  text-align: center;
+}
+
+/* Item */
+.service-item {
+  position: relative;
+  padding: 10px 20px;
+}
+
+/* Divider line */
+.service-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 15%;
+  height: 70%;
+  width: 1px;
+  background: #f0cfa5;
+}
+
+/* Icon */
+.service-item i {
+  font-size: 34px;
+  color: #e04b5a;
+  margin-bottom: 12px;
+}
+
+/* Title */
+.service-item h4 {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+/* Description */
+.service-item p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .service-bar {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 40px;
+  }
+
+  .service-item:not(:last-child)::after {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .service-bar {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,151 @@
+/* =============================== SECTION =============================== */
+.help-section {
+  padding: 90px 60px;
+  background: #ffffff;
+}
+
+.help-container {
+  max-width: 1400px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 70px;
+}
+
+/* =============================== IMAGE STACK =============================== */
+.help-images {
+  position: relative;
+  width: 700px;
+  height: 520px;
+}
+
+.image-card {
+  position: absolute;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+
+.image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Left Image */
+.image-left {
+  width: 420px;
+  height: 520px;
+  left: 0;
+  top: 0;
+  z-index: 1;
+}
+
+/* Right Image */
+.image-right {
+  width: 420px;
+  height: 420px;
+  left: 260px;
+  top: 60px;
+  z-index: 2;
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.18);
+}
+
+/* Hover motion */
+.help-images:hover .image-left {
+  transform: translateY(-10px);
+}
+
+.help-images:hover .image-right {
+  transform: translateY(10px) scale(1.04);
+  box-shadow: 0 40px 70px rgba(0, 0, 0, 0.25);
+}
+
+/* =============================== CONTENT =============================== */
+.help-content h2 {
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: 18px;
+}
+
+.help-content p {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.7;
+  max-width: 520px;
+  margin-bottom: 34px;
+}
+
+/* =============================== BUTTONS =============================== */
+.help-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+/* Primary Button */
+.btn-primary {
+  background: #c93044;
+  color: #fff;
+  border: none;
+  padding: 14px 30px;
+  font-size: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.35s ease;
+}
+
+.btn-primary:hover {
+  background: #a82135;
+  transform: translateY(-3px);
+  box-shadow: 0 14px 28px rgba(201, 48, 68, 0.35);
+}
+
+.btn-primary:active {
+  transform: scale(0.96);
+}
+
+/* Outline Button */
+.btn-outline {
+  background: transparent;
+  border: 1.5px solid #c93044;
+  color: #c93044;
+  padding: 14px 30px;
+  font-size: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.35s ease;
+}
+
+.btn-outline:hover {
+  background: #c93044;
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px rgba(201, 48, 68, 0.3);
+}
+
+.btn-outline:active {
+  transform: scale(0.96);
+}
+
+/* =============================== RESPONSIVE =============================== */
+@media (max-width: 1100px) {
+  .help-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .help-images {
+    margin: auto;
+    height: 560px;
+  }
+
+  .image-right {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .help-buttons {
+    justify-content: center;
+  }
+}

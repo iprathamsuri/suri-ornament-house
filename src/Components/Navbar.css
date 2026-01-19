@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.navbar {
+  height: 70px;
+  background-color:#2C4F57;
+  display: flex;
+  align-items: center;
+  padding: 0 30px;
+  color: white;
+}
+
+/* Logo */
+.logo img{
+  height: 75px;
+}
+
+/* Search */
+/* Center search bar */
+.search-box {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+/* Search input */
+.search-box input {
+  width: 55%;
+  padding: 12px 45px 12px 18px; /* space for icon */
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+.search-box input:focus {
+  box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.3);
+}
+
+
+/* Search icon INSIDE input */
+.search-box i {
+  position: absolute;
+  right: 25%;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #777;
+  cursor: pointer;
+}
+.search-box i:hover {
+  color: #d4af37;
+}
+
+
+/* Icons */
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-left: 30px;
+}
+
+.nav-icons i {
+  font-size: 20px;
+  cursor: pointer;
+  color: #d4af37;
+}
+
+/* Profile */
+.profile {
+  position: relative;
+}
+
+.profile-dropdown {
+  position: absolute;
+  right: 0;
+  top: 45px;
+  background: #fff;
+  color: #000;
+  width: 160px;
+  border-radius: 8px;
+  display: none;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.profile-dropdown a {
+  display: block;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: #000;
+}
+
+.profile-dropdown a:hover {
+  background-color: #f2f2f2;
+}
